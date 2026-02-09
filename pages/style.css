@@ -1,0 +1,80 @@
+/* 1. إعدادات عامة لكل الصفحة */
+* {
+  margin: 0; /* إزالة المسافات الافتراضية  عشان الامتثال للمتصفحات */
+  padding: 0; /* إزالة الحشوة الافتراضية */
+  box-sizing: border-box; /* يحمي من طريقة حساب الحجم حتى يكون ممتثل للمتصفحات  */
+}
+
+/* 2. الصفحة بطول الشاشة كامل */
+html,
+body {
+  height: 100%; /* مهم عشان الفوتر ينزل لتحت */
+}
+
+/* 3. ترتيب الصفحة عمودي */
+body {
+  display: flex; /* تفعيل flex */
+  flex-direction: column; /* العناصر فوق بعض */
+  font-family: Arial, sans-serif;
+}
+
+/* 4. الهيدر */
+.header {
+  background: #222;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+/* 5. القائمة */
+.nav ul {
+  display: flex; /* تفعيل flex */
+  justify-content: right; /* توسيط العناصر */
+  list-style: none; /* إزالة النقاط */
+  background: #444;
+
+}
+
+.nav li {
+  margin: 10px; /* مسافة بين العناصر */
+}
+
+.nav a {
+  color: white;
+  text-decoration: none; /* إزالة الخط تحت الرابط */
+}
+
+/* 6. محتوى الصفحة */
+.content {
+  flex: 1; /* flex: 1 يجعل التصميم متجاوبًا تلقائيًا لأنه يقسم المساحة بالتساوي.هذا يجعل الفوتر دائمًا أسفل الصفحة  flex: <flex-grow> <flex-shrink> <flex-basis>;
+*/
+  padding: 20px;
+}
+
+/* 7. الفوتر */
+.footer {
+  background: #222;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+.nn:hover {
+ 
+  padding: 0; /* مساحة حول النص */
+  /* مهم لو بدك الخلفية تظهر حول النص */
+  cursor: pointer;
+  padding: 5px 10px;
+  color: white;
+  background-color: #555;
+  text-decoration: none;
+
+  
+}
+ /* تأثير سلس عند تغير اللون */
+/* 8. تجاوب الهاتف transition: all 0.2s ease;*/
+@media (max-width: 450px) {
+  .nav ul {
+    flex-direction: column; /* القائمة تصبح عمودية */
+    align-items: center; /* توسيط عناصر القائمة */
+  }
+}
